@@ -1,0 +1,4 @@
+Database connection failed! Error details:
+Access denied for user 'root'@'localhost' (using password: NO)
+
+Please ensure your MySQL server is running locally on port 3306 and the database "restaurant_billing" is created by importing "backend/schema.sql".
